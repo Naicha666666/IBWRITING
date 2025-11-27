@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IB Writing Assistant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <header class="main-header">
+            <div class="logo">
+                <span class="logo-icon">✒️</span>
+                <h1>IB Scholar</h1>
+            </div>
+            <nav class="main-nav">
+                <button class="nav-btn active" data-target="english">English A</button>
+                <button class="nav-btn" data-target="french">Français B</button>
+                <button class="nav-btn" data-target="history">History</button>
+                <button class="nav-btn" data-target="writing">Writing Lab</button>
+            </nav>
+        </header>
+
+        <main id="content-area" class="content-area">
+            <!-- Content will be loaded here dynamically -->
+            <div class="welcome-screen">
+                <h2>Welcome to your IB Writing Assistant</h2>
+                <p>Select a subject above to access writing guides, structures, and tools.</p>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <h3>English A</h3>
+                        <p>Paper 1 Analysis & Paper 2 Comparative Essay structures.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Français B</h3>
+                        <p>Text types, formats, and logical connectors.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>History</h3>
+                        <p>OPVL analysis tool and essay writing guides.</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="main-footer">
+            <p>&copy; 2024 IB Scholar Assistant. Designed for Excellence.</p>
+        </footer>
+    </div>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
